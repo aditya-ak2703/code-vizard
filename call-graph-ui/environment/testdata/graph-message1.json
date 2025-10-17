@@ -1,0 +1,50 @@
+{
+    "type": "graph",
+    "data": {
+        "nodes": [
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc",
+                "name": "calc",
+                "group": "",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#main",
+                "name": "main",
+                "group": "",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#add",
+                "name": "add",
+                "group": "",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#subtract",
+                "name": "subtract",
+                "group": "",
+                "x": 0,
+                "y": 0
+            }
+        ],
+        "edges": [
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#add"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#subtract"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#main",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc"
+            }
+        ],
+        "anchor": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc"
+    }
+}

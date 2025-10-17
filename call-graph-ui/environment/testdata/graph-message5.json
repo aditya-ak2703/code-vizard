@@ -1,0 +1,72 @@
+{
+    "type": "graph",
+    "data": {
+        "nodes": [
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#main",
+                "name": "main",
+                "group": "main.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/root.ts#IAmRoot",
+                "name": "IAmRoot",
+                "group": "root.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc",
+                "name": "calc",
+                "group": "main.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/level3.ts#funCalle",
+                "name": "funCalle",
+                "group": "level3.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#add",
+                "name": "add",
+                "group": "main.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#subtract",
+                "name": "subtract",
+                "group": "main.ts",
+                "x": 0,
+                "y": 0
+            }
+        ],
+        "edges": [
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#main",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#main",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/level3.ts#funCalle"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/root.ts#IAmRoot",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#main"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#add"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#calc",
+                "target": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#subtract"
+            }
+        ],
+        "anchor": "/Users/adityakumar/Desktop/vizard/dummy/main.ts#main"
+    }
+}

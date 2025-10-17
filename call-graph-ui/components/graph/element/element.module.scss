@@ -1,0 +1,12 @@
+@import '../../../theme/dark.scss';
+
+.elementContainer {
+    fill: #36343B;
+}
+
+.elementText {
+    text-anchor: middle;
+    font-size: 12px;
+    fill: $primary-fg;
+}
+

@@ -1,0 +1,14 @@
+@import '../../../theme/dark.scss';
+
+.groupRect {
+    fill: $surface;
+    stroke: $outline;
+    stroke-width: 1px;
+}
+
+.groupTitle {
+    text-anchor: middle;
+    font-size: 14px;
+    font-weight: bold;
+    fill: $secondary-fg;
+}

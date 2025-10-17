@@ -1,0 +1,588 @@
+{
+    "type": "graph",
+    "data": {
+        "anchor": "main.ts#app",
+        "nodes": [
+            {
+                "id": "main.ts#app",
+                "group": "main.ts",
+                "name": "app"
+            },
+            {
+                "id": "main.ts#initialize",
+                "group": "main.ts",
+                "name": "initialize"
+            },
+            {
+                "id": "main.ts#setupRoutes",
+                "group": "main.ts",
+                "name": "setupRoutes"
+            },
+            {
+                "id": "main.ts#startServer",
+                "group": "main.ts",
+                "name": "startServer"
+            },
+            {
+                "id": "main.ts#handleShutdown",
+                "group": "main.ts",
+                "name": "handleShutdown"
+            },
+            {
+                "id": "auth.ts#authenticate",
+                "group": "auth.ts",
+                "name": "authenticate"
+            },
+            {
+                "id": "auth.ts#validateToken",
+                "group": "auth.ts",
+                "name": "validateToken"
+            },
+            {
+                "id": "auth.ts#generateToken",
+                "group": "auth.ts",
+                "name": "generateToken"
+            },
+            {
+                "id": "auth.ts#hashPassword",
+                "group": "auth.ts",
+                "name": "hashPassword"
+            },
+            {
+                "id": "auth.ts#verifyPassword",
+                "group": "auth.ts",
+                "name": "verifyPassword"
+            },
+            {
+                "id": "auth.ts#refreshToken",
+                "group": "auth.ts",
+                "name": "refreshToken"
+            },
+            {
+                "id": "database.ts#connect",
+                "group": "database.ts",
+                "name": "connect"
+            },
+            {
+                "id": "database.ts#query",
+                "group": "database.ts",
+                "name": "query"
+            },
+            {
+                "id": "database.ts#insert",
+                "group": "database.ts",
+                "name": "insert"
+            },
+            {
+                "id": "database.ts#update",
+                "group": "database.ts",
+                "name": "update"
+            },
+            {
+                "id": "database.ts#delete",
+                "group": "database.ts",
+                "name": "delete"
+            },
+            {
+                "id": "database.ts#transaction",
+                "group": "database.ts",
+                "name": "transaction"
+            },
+            {
+                "id": "database.ts#close",
+                "group": "database.ts",
+                "name": "close"
+            },
+            {
+                "id": "api.ts#getUsers",
+                "group": "api.ts",
+                "name": "getUsers"
+            },
+            {
+                "id": "api.ts#createUser",
+                "group": "api.ts",
+                "name": "createUser"
+            },
+            {
+                "id": "api.ts#updateUser",
+                "group": "api.ts",
+                "name": "updateUser"
+            },
+            {
+                "id": "api.ts#deleteUser",
+                "group": "api.ts",
+                "name": "deleteUser"
+            },
+            {
+                "id": "api.ts#getUserById",
+                "group": "api.ts",
+                "name": "getUserById"
+            },
+            {
+                "id": "api.ts#validateUserData",
+                "group": "api.ts",
+                "name": "validateUserData"
+            },
+            {
+                "id": "utils.ts#formatDate",
+                "group": "utils.ts",
+                "name": "formatDate"
+            },
+            {
+                "id": "utils.ts#parseDate",
+                "group": "utils.ts",
+                "name": "parseDate"
+            },
+            {
+                "id": "utils.ts#sanitizeInput",
+                "group": "utils.ts",
+                "name": "sanitizeInput"
+            },
+            {
+                "id": "utils.ts#generateId",
+                "group": "utils.ts",
+                "name": "generateId"
+            },
+            {
+                "id": "utils.ts#validateEmail",
+                "group": "utils.ts",
+                "name": "validateEmail"
+            },
+            {
+                "id": "utils.ts#encryptData",
+                "group": "utils.ts",
+                "name": "encryptData"
+            },
+            {
+                "id": "utils.ts#decryptData",
+                "group": "utils.ts",
+                "name": "decryptData"
+            },
+            {
+                "id": "middleware.ts#cors",
+                "group": "middleware.ts",
+                "name": "cors"
+            },
+            {
+                "id": "middleware.ts#logging",
+                "group": "middleware.ts",
+                "name": "logging"
+            },
+            {
+                "id": "middleware.ts#rateLimit",
+                "group": "middleware.ts",
+                "name": "rateLimit"
+            },
+            {
+                "id": "middleware.ts#errorHandler",
+                "group": "middleware.ts",
+                "name": "errorHandler"
+            },
+            {
+                "id": "middleware.ts#authMiddleware",
+                "group": "middleware.ts",
+                "name": "authMiddleware"
+            },
+            {
+                "id": "middleware.ts#validateRequest",
+                "group": "middleware.ts",
+                "name": "validateRequest"
+            },
+            {
+                "id": "config.ts#loadConfig",
+                "group": "config.ts",
+                "name": "loadConfig"
+            },
+            {
+                "id": "config.ts#getDatabaseConfig",
+                "group": "config.ts",
+                "name": "getDatabaseConfig"
+            },
+            {
+                "id": "config.ts#getServerConfig",
+                "group": "config.ts",
+                "name": "getServerConfig"
+            },
+            {
+                "id": "config.ts#getAuthConfig",
+                "group": "config.ts",
+                "name": "getAuthConfig"
+            },
+            {
+                "id": "config.ts#validateConfig",
+                "group": "config.ts",
+                "name": "validateConfig"
+            },
+            {
+                "id": "logger.ts#log",
+                "group": "logger.ts",
+                "name": "log"
+            },
+            {
+                "id": "logger.ts#error",
+                "group": "logger.ts",
+                "name": "error"
+            },
+            {
+                "id": "logger.ts#warn",
+                "group": "logger.ts",
+                "name": "warn"
+            },
+            {
+                "id": "logger.ts#info",
+                "group": "logger.ts",
+                "name": "info"
+            },
+            {
+                "id": "logger.ts#debug",
+                "group": "logger.ts",
+                "name": "debug"
+            },
+            {
+                "id": "logger.ts#formatMessage",
+                "group": "logger.ts",
+                "name": "formatMessage"
+            },
+            {
+                "id": "logger.ts#writeToFile",
+                "group": "logger.ts",
+                "name": "writeToFile"
+            },
+            {
+                "id": "validation.ts#validateSchema",
+                "group": "validation.ts",
+                "name": "validateSchema"
+            },
+            {
+                "id": "validation.ts#validateUser",
+                "group": "validation.ts",
+                "name": "validateUser"
+            },
+            {
+                "id": "validation.ts#validateEmail",
+                "group": "validation.ts",
+                "name": "validateEmail"
+            },
+            {
+                "id": "validation.ts#validatePassword",
+                "group": "validation.ts",
+                "name": "validatePassword"
+            },
+            {
+                "id": "validation.ts#sanitizeData",
+                "group": "validation.ts",
+                "name": "sanitizeData"
+            }
+        ],
+        "edges": [
+            {
+                "source": "main.ts#app",
+                "target": "main.ts#initialize"
+            },
+            {
+                "source": "main.ts#app",
+                "target": "main.ts#setupRoutes"
+            },
+            {
+                "source": "main.ts#app",
+                "target": "main.ts#startServer"
+            },
+            {
+                "source": "main.ts#initialize",
+                "target": "config.ts#loadConfig"
+            },
+            {
+                "source": "main.ts#initialize",
+                "target": "database.ts#connect"
+            },
+            {
+                "source": "main.ts#initialize",
+                "target": "logger.ts#log"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "middleware.ts#cors"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "middleware.ts#logging"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "middleware.ts#rateLimit"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "middleware.ts#errorHandler"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "api.ts#getUsers"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "api.ts#createUser"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "api.ts#updateUser"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "api.ts#deleteUser"
+            },
+            {
+                "source": "main.ts#setupRoutes",
+                "target": "api.ts#getUserById"
+            },
+            {
+                "source": "main.ts#startServer",
+                "target": "config.ts#getServerConfig"
+            },
+            {
+                "source": "main.ts#startServer",
+                "target": "logger.ts#info"
+            },
+            {
+                "source": "main.ts#handleShutdown",
+                "target": "database.ts#close"
+            },
+            {
+                "source": "main.ts#handleShutdown",
+                "target": "logger.ts#info"
+            },
+            {
+                "source": "auth.ts#authenticate",
+                "target": "auth.ts#validateToken"
+            },
+            {
+                "source": "auth.ts#authenticate",
+                "target": "auth.ts#verifyPassword"
+            },
+            {
+                "source": "auth.ts#authenticate",
+                "target": "logger.ts#log"
+            },
+            {
+                "source": "auth.ts#validateToken",
+                "target": "utils.ts#decryptData"
+            },
+            {
+                "source": "auth.ts#generateToken",
+                "target": "utils.ts#encryptData"
+            },
+            {
+                "source": "auth.ts#hashPassword",
+                "target": "utils.ts#encryptData"
+            },
+            {
+                "source": "auth.ts#verifyPassword",
+                "target": "utils.ts#decryptData"
+            },
+            {
+                "source": "auth.ts#refreshToken",
+                "target": "auth.ts#generateToken"
+            },
+            {
+                "source": "database.ts#connect",
+                "target": "config.ts#getDatabaseConfig"
+            },
+            {
+                "source": "database.ts#connect",
+                "target": "logger.ts#info"
+            },
+            {
+                "source": "database.ts#query",
+                "target": "logger.ts#debug"
+            },
+            {
+                "source": "database.ts#insert",
+                "target": "database.ts#query"
+            },
+            {
+                "source": "database.ts#update",
+                "target": "database.ts#query"
+            },
+            {
+                "source": "database.ts#delete",
+                "target": "database.ts#query"
+            },
+            {
+                "source": "database.ts#transaction",
+                "target": "database.ts#query"
+            },
+            {
+                "source": "database.ts#close",
+                "target": "logger.ts#info"
+            },
+            {
+                "source": "api.ts#getUsers",
+                "target": "middleware.ts#authMiddleware"
+            },
+            {
+                "source": "api.ts#getUsers",
+                "target": "database.ts#query"
+            },
+            {
+                "source": "api.ts#getUsers",
+                "target": "utils.ts#formatDate"
+            },
+            {
+                "source": "api.ts#createUser",
+                "target": "middleware.ts#authMiddleware"
+            },
+            {
+                "source": "api.ts#createUser",
+                "target": "api.ts#validateUserData"
+            },
+            {
+                "source": "api.ts#createUser",
+                "target": "database.ts#insert"
+            },
+            {
+                "source": "api.ts#createUser",
+                "target": "utils.ts#generateId"
+            },
+            {
+                "source": "api.ts#updateUser",
+                "target": "middleware.ts#authMiddleware"
+            },
+            {
+                "source": "api.ts#updateUser",
+                "target": "api.ts#validateUserData"
+            },
+            {
+                "source": "api.ts#updateUser",
+                "target": "database.ts#update"
+            },
+            {
+                "source": "api.ts#deleteUser",
+                "target": "middleware.ts#authMiddleware"
+            },
+            {
+                "source": "api.ts#deleteUser",
+                "target": "database.ts#delete"
+            },
+            {
+                "source": "api.ts#getUserById",
+                "target": "middleware.ts#authMiddleware"
+            },
+            {
+                "source": "api.ts#getUserById",
+                "target": "database.ts#query"
+            },
+            {
+                "source": "api.ts#validateUserData",
+                "target": "validation.ts#validateUser"
+            },
+            {
+                "source": "api.ts#validateUserData",
+                "target": "validation.ts#validateEmail"
+            },
+            {
+                "source": "api.ts#validateUserData",
+                "target": "validation.ts#validatePassword"
+            },
+            {
+                "source": "utils.ts#formatDate",
+                "target": "utils.ts#parseDate"
+            },
+            {
+                "source": "utils.ts#sanitizeInput",
+                "target": "validation.ts#sanitizeData"
+            },
+            {
+                "source": "utils.ts#validateEmail",
+                "target": "validation.ts#validateEmail"
+            },
+            {
+                "source": "middleware.ts#cors",
+                "target": "logger.ts#debug"
+            },
+            {
+                "source": "middleware.ts#logging",
+                "target": "logger.ts#log"
+            },
+            {
+                "source": "middleware.ts#rateLimit",
+                "target": "database.ts#query"
+            },
+            {
+                "source": "middleware.ts#errorHandler",
+                "target": "logger.ts#error"
+            },
+            {
+                "source": "middleware.ts#authMiddleware",
+                "target": "auth.ts#authenticate"
+            },
+            {
+                "source": "middleware.ts#validateRequest",
+                "target": "validation.ts#validateSchema"
+            },
+            {
+                "source": "config.ts#loadConfig",
+                "target": "config.ts#validateConfig"
+            },
+            {
+                "source": "config.ts#getDatabaseConfig",
+                "target": "config.ts#loadConfig"
+            },
+            {
+                "source": "config.ts#getServerConfig",
+                "target": "config.ts#loadConfig"
+            },
+            {
+                "source": "config.ts#getAuthConfig",
+                "target": "config.ts#loadConfig"
+            },
+            {
+                "source": "config.ts#validateConfig",
+                "target": "logger.ts#error"
+            },
+            {
+                "source": "logger.ts#log",
+                "target": "logger.ts#formatMessage"
+            },
+            {
+                "source": "logger.ts#error",
+                "target": "logger.ts#formatMessage"
+            },
+            {
+                "source": "logger.ts#warn",
+                "target": "logger.ts#formatMessage"
+            },
+            {
+                "source": "logger.ts#info",
+                "target": "logger.ts#formatMessage"
+            },
+            {
+                "source": "logger.ts#debug",
+                "target": "logger.ts#formatMessage"
+            },
+            {
+                "source": "logger.ts#formatMessage",
+                "target": "logger.ts#writeToFile"
+            },
+            {
+                "source": "validation.ts#validateSchema",
+                "target": "validation.ts#sanitizeData"
+            },
+            {
+                "source": "validation.ts#validateUser",
+                "target": "validation.ts#validateEmail"
+            },
+            {
+                "source": "validation.ts#validateUser",
+                "target": "validation.ts#validatePassword"
+            },
+            {
+                "source": "validation.ts#validateEmail",
+                "target": "utils.ts#validateEmail"
+            },
+            {
+                "source": "validation.ts#validatePassword",
+                "target": "auth.ts#hashPassword"
+            }
+        ]
+    }
+}

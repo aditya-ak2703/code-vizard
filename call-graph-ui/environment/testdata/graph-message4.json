@@ -1,0 +1,113 @@
+{
+    "type": "graph",
+    "data": {
+        "nodes": [
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls",
+                "name": "resolveIncomingCalls",
+                "group": "generator.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#generateFuncCallGraph",
+                "name": "generateFuncCallGraph",
+                "group": "generator.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/command-manager.ts#generateFuncCallGraph",
+                "name": "generateFuncCallGraph",
+                "group": "command-manager.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#normalizedPath",
+                "name": "normalizedPath",
+                "group": "generator.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#visitFunc",
+                "name": "visitFunc",
+                "group": "generator.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#VisitedFile",
+                "name": "VisitedFile",
+                "group": "generator.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#hasVisitedFunc",
+                "name": "hasVisitedFunc",
+                "group": "generator.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/extension.ts#activate",
+                "name": "activate",
+                "group": "extension.ts",
+                "x": 0,
+                "y": 0
+            },
+            {
+                "id": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#keyFromPosition",
+                "name": "keyFromPosition",
+                "group": "generator.ts",
+                "x": 0,
+                "y": 0
+            }
+        ],
+        "edges": [
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#normalizedPath"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#visitFunc"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#VisitedFile"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#hasVisitedFunc"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#generateFuncCallGraph",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/command-manager.ts#generateFuncCallGraph",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#generateFuncCallGraph"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#visitFunc",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#keyFromPosition"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#hasVisitedFunc",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#keyFromPosition"
+            },
+            {
+                "source": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/extension.ts#activate",
+                "target": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/command-manager.ts#generateFuncCallGraph"
+            }
+        ],
+        "anchor": "/Users/adityakumar/Desktop/vizard/crabviz/editors/code/src/generator.ts#resolveIncomingCalls"
+    }
+}

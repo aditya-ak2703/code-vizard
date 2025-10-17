@@ -1,0 +1,9 @@
+- [ ] Order of elements inside group should be in order of definition
+- [x] On changing tab and coming back to vizard screen, we are loosing graph
+- [ ] Left decendsnts are not rendering on graph
+- [ ] For Self call, can a new type of arrow which properly points to itself in left/right cornet
+- [ ] Give ability to drag
+- [ ] Double click on any element to navigate to code
+- [ ] Add symbol for type of element (File/Class/method/...)
+- [ ] Ability to zoom in and zoom out using pinch 
+- [ ] fix layout, groups are overlapping

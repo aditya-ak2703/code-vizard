@@ -1,0 +1,20 @@
+@import '../../../theme/dark.scss';
+
+.path {
+    marker-end: url(#arrowhead);
+    stroke-width: 1px;
+    stroke: $primary-fg;
+    fill: none;
+}
+
+.invisiblePath {
+    stroke-width: 20px;
+    stroke: transparent;
+    fill: none;
+    z-index: 999999;
+}
+
+.invisiblePath:hover ~ .path {
+    stroke-width: 2px;
+    stroke: $tertiary;
+}
