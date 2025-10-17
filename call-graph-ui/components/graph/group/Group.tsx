@@ -38,7 +38,6 @@ export default function Group({node}: GroupProps) {
     }, [])
 
     const onMouseUp = useCallback(function () {
-        console.log("mouse up from group");
         updateIsMouseDown(false);
         document.removeEventListener('mousemove', onMouseMove)
     }, [])

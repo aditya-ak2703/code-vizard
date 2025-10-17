@@ -13,7 +13,6 @@ export default function Element({ node }: IElementProps) {
     
 
     const dims = layoutData.elementPositions[node.id];
-    console.log("el nodei with id ", node.id, "updating...", dims);
 
     return (
         <g>

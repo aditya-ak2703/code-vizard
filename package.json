@@ -3,6 +3,7 @@
   "displayName": "code-vizard",
   "description": "",
   "publisher": "codevizard",
+  "icon": "logo.png",
   "version": "0.0.2",
   "engines": {
     "vscode": "^1.99.0"

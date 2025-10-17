@@ -6,10 +6,26 @@ import Path from "./path/Path";
 import useLoadGraph from "./useLoadGraph";
 import styles from './graph.module.scss';
 import { useCallback, useEffect, useState } from "react";
+import { useZoom } from "./hooks/useZoom";
+import { ZoomControls } from "./ZoomControls";
 
 export default function Component() {
     const { data, processedData, updateGroupPosition } = useLoadGraph();
     const [viewPort, updateViewPort] = useState('');
+    
+    // Initialize zoom functionality
+    const {
+        zoom,
+        svgRef,
+        zoomHandlers,
+        zoomActions,
+        transformStyle
+    } = useZoom({
+        minZoom: 0.1,
+        maxZoom: 5,
+        initialZoom: 1
+    });
+    
     console.log('processedData = ', processedData);
 
     const [isMouseDown, updateIsMouseDown] = useState(false);
@@ -19,7 +35,6 @@ export default function Component() {
     }, []);
 
     const onMouseUp = useCallback(function () {
-        console.log("mouse up from index");
         updateIsMouseDown(false);
     }, [])
 
@@ -30,7 +45,7 @@ export default function Component() {
             document.removeEventListener('mousedown', onMouseDown);
             document.removeEventListener('mouseup', onMouseUp);
         }
-    }, []);
+    }, [onMouseDown, onMouseUp]);
 
     useEffect(function () {
         if(data && processedData && !isMouseDown) {
@@ -43,7 +58,7 @@ export default function Component() {
                 const viewBoxHeight = maxY - viewBoxY;
                 updateViewPort(`${viewBoxX} ${viewBoxY} ${viewBoxWidth} ${viewBoxHeight}`);
         }
-    }, [processedData, isMouseDown]);
+    }, [data, processedData, isMouseDown]);
 
     if (!data || !processedData) {
         return <div>
@@ -55,12 +70,23 @@ export default function Component() {
 
     return (
         <LayoutGroupContext.Provider value={{ layoutData: processedData, updateGroupPosition }}>
-            <div style={{ height: '100vh', width: '100vw', overflow: 'auto' }}>
+            <div style={{ height: '100vh', width: '100vw', overflow: 'hidden', position: 'relative' }}>
+                {/* Zoom Controls */}
+                <ZoomControls
+                    onZoomIn={zoomActions.zoomIn}
+                    onZoomOut={zoomActions.zoomOut}
+                    onReset={zoomActions.resetZoom}
+                    currentZoom={zoom}
+                />
+
                 {data && (
                     <svg
+                        ref={svgRef}
                         width="100%"
                         height="100%"
                         viewBox={viewPort}
+                        style={transformStyle}
+                        {...zoomHandlers}
                     >
                         {processedData.groupTraversal.map((node) => {
                             return <Group key={node.group} node={node} />;
