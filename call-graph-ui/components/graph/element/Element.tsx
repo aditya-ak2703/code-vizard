@@ -10,8 +10,10 @@ export interface IElementProps {
 
 export default function Element({ node }: IElementProps) {
     const {layoutData} = useContext(LayoutGroupContext);
+    
 
     const dims = layoutData.elementPositions[node.id];
+    console.log("el nodei with id ", node.id, "updating...", dims);
 
     return (
         <g>

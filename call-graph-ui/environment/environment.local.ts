@@ -1,4 +1,4 @@
-import graphMessage from './testdata/graph-message5.json';
+import graphMessage from './testdata/graph-message3.json';
 
 export function setupEnvironment(): void {
     console.log('Setting up local environment...');

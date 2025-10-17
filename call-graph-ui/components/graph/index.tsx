@@ -5,9 +5,45 @@ import Group from "./group/Group";
 import Path from "./path/Path";
 import useLoadGraph from "./useLoadGraph";
 import styles from './graph.module.scss';
+import { useCallback, useEffect, useState } from "react";
 
 export default function Component() {
-    const { data, processedData } = useLoadGraph();
+    const { data, processedData, updateGroupPosition } = useLoadGraph();
+    const [viewPort, updateViewPort] = useState('');
+    console.log('processedData = ', processedData);
+
+    const [isMouseDown, updateIsMouseDown] = useState(false);
+
+    const onMouseDown = useCallback(function() {
+        updateIsMouseDown(true);
+    }, []);
+
+    const onMouseUp = useCallback(function () {
+        console.log("mouse up from index");
+        updateIsMouseDown(false);
+    }, [])
+
+    useEffect(function () {
+        document.addEventListener('mousedown', onMouseDown);
+        document.addEventListener('mouseup', onMouseUp);
+        return () => {
+            document.removeEventListener('mousedown', onMouseDown);
+            document.removeEventListener('mouseup', onMouseUp);
+        }
+    }, []);
+
+    useEffect(function () {
+        if(data && processedData && !isMouseDown) {
+                // Calculate viewBox to ensure proper scaling and centering
+                const viewBoxX = Math.min(...processedData.groupTraversal.map(node => node.x ?? 0)) - VIEW_BOX_MARGIN;
+                const viewBoxY = Math.min(...processedData.groupTraversal.map(node => node.y ?? 0)) - VIEW_BOX_MARGIN;
+                const maxX = Math.max(...processedData.groupTraversal.map(node => (node.x ?? 0) + processedData.groupDimensions[node.group].width)) + VIEW_BOX_MARGIN;
+                const maxY = Math.max(...processedData.groupTraversal.map(node => (node.y ?? 0) + processedData.groupDimensions[node.group].height)) + VIEW_BOX_MARGIN;
+                const viewBoxWidth = maxX - viewBoxX;
+                const viewBoxHeight = maxY - viewBoxY;
+                updateViewPort(`${viewBoxX} ${viewBoxY} ${viewBoxWidth} ${viewBoxHeight}`);
+        }
+    }, [processedData, isMouseDown]);
 
     if (!data || !processedData) {
         return <div>
@@ -15,24 +51,16 @@ export default function Component() {
         </div>;
     }
 
-    console.log('processedData = ', processedData);
-
-    // Calculate viewBox to ensure proper scaling and centering
-    const viewBoxX = Math.min(...processedData.groupTraversal.map(node => node.x ?? 0)) - VIEW_BOX_MARGIN;
-    const viewBoxY = Math.min(...processedData.groupTraversal.map(node => node.y ?? 0)) - VIEW_BOX_MARGIN;
-    const maxX = Math.max(...processedData.groupTraversal.map(node => (node.x ?? 0) + processedData.groupDimensions[node.group].width)) + VIEW_BOX_MARGIN;
-    const maxY = Math.max(...processedData.groupTraversal.map(node => (node.y ?? 0) + processedData.groupDimensions[node.group].height)) + VIEW_BOX_MARGIN;
-    const viewBoxWidth = maxX - viewBoxX;
-    const viewBoxHeight = maxY - viewBoxY;
+    
 
     return (
-        <LayoutGroupContext.Provider value={{ layoutData: processedData }}>
+        <LayoutGroupContext.Provider value={{ layoutData: processedData, updateGroupPosition }}>
             <div style={{ height: '100vh', width: '100vw', overflow: 'auto' }}>
                 {data && (
                     <svg
                         width="100%"
                         height="100%"
-                        viewBox={`${viewBoxX} ${viewBoxY} ${viewBoxWidth} ${viewBoxHeight}`}
+                        viewBox={viewPort}
                     >
                         {processedData.groupTraversal.map((node) => {
                             return <Group key={node.group} node={node} />;
